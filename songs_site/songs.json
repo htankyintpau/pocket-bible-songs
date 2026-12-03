@@ -185,6 +185,46 @@
       "lyrics": "s018.txt",
       "durationSec": 268,
       "sizeBytes": 5462005 
+    },
+    {
+      "id": "s019",
+      "title": "ခရစ္စမတ် ရက်မြတ်",
+      "artist": "HWC CAROL",
+      "category": "christmas",
+      "url": "ခရစ္စမတ် ရက်မြတ်.mp3",
+      "lyrics": "s019.txt",
+      "durationSec": 191,
+      "sizeBytes": 3139052 
+    },
+    {
+      "id": "s020",
+      "title": "ဒီဇင်ဘာ အလွမ်း",
+      "artist": "Ringo",
+      "category": "christmas",
+      "url": "ဒီဇင်ဘာ အလွမ်း.mp3",
+      "lyrics": "s020.txt",
+      "durationSec": 234,
+      "sizeBytes": 3765884 
+    },
+    {
+      "id": "s021",
+      "title": "ဒီည",
+      "artist": "Jenny",
+      "category": "christmas",
+      "url": "ဒီည.mp3",
+      "lyrics": "s021.txt",
+      "durationSec": 213,
+      "sizeBytes": 3250028  
+    },
+    {
+      "id": "s022",
+      "title": "နှုတ်ဆက်သီချင်း",
+      "artist": "HWC Carol",
+      "category": "christmas",
+      "url": "နှုတ်ဆက်သီချင်း.mp3",
+      "lyrics": "s022.txt",
+      "durationSec": 87,
+      "sizeBytes": 786284 
     }
   ]
 }
