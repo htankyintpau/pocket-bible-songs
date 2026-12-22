@@ -375,6 +375,136 @@
       "lyrics": "s037.txt",
       "durationSec": 1577,
       "sizeBytes": 37853981 
+    },
+      {
+      "id": "s038",
+      "title": "သိကျွမ်းချင်တယ်",
+      "artist": "City Christian Assembly",
+      "category": "worship",
+      "url": "သိကျွမ်းချင်တယ်.mp3",
+      "lyrics": "s038.txt",
+      "durationSec": 393,
+      "sizeBytes": 9426698
+    },
+    {
+      "id": "s039",
+      "title": "ဆန္ဒတစ်ခု",
+      "artist": "Kay Kay Moe",
+      "category": "worship",
+      "url": "ဆန္ဒတစ်ခု.mp3",
+      "lyrics": "s039.txt",
+      "durationSec": 317,
+      "sizeBytes": 7602176
+    },
+    {
+      "id": "s040",
+      "title": "အရာရာ",
+      "artist": "HWC Worship",
+      "category": "worship",
+      "url": "အရာရာ.mp3",
+      "lyrics": "s040.txt",
+      "durationSec": 329,
+      "sizeBytes": 7906222
+    },
+    {
+      "id": "s041",
+      "title": "သာ၍",
+      "artist": "AG Youth",
+      "category": "worship",
+      "url": "သာ၍.mp3",
+      "lyrics": "s041.txt",
+      "durationSec": 339,
+      "sizeBytes": 8136950
+    },
+    {
+      "id": "s042",
+      "title": "ကျေးဇူးတင်တယ် Thank you LORD",
+      "artist": "Khue Htel Pel,Anna,Khu Reh,Hta Hta,Cho Cho,Moe",
+      "category": "worship",
+      "url": "ကျေးဇူးတင်တယ် Thank you LORD.mp3",
+      "lyrics": "s042.txt",
+      "durationSec": 308,
+      "sizeBytes": 7402947
+    },
+    {
+      "id": "s043",
+      "title": "အောင်မြင်သောသူ",
+      "artist": "Paul Gyi,Saw Tar,Kane",
+      "category": "worship",
+      "url": "အောင်မြင်သောသူ.mp3",
+      "lyrics": "s043.txt",
+      "durationSec": 261,
+      "sizeBytes": 6270484
+    },
+    {
+      "id": "s044",
+      "title": "ကိုယ်တော်အတူရှိရင်",
+      "artist": "Kim Pau, Ah Ngae Lay, Khai Pi, Khual Pi",
+      "category": "worship",
+      "url": "ကိုယ်တော်အတူရှိရင်.mp3",
+      "lyrics": "s044.txt",
+      "durationSec": 317,
+      "sizeBytes": 7623148
+    },
+    {
+      "id": "s045",
+      "title": "မမျှော်လင့်တဲ့ တစ်နေ့မှာ နေဝင်ခဲ့ရင်",
+      "artist": "Irene Zinmar Myint",
+      "category": "worship",
+      "url": "မမျှော်လင့်တဲ့ တစ်နေ့မှာ နေဝင်ခဲ့ရင်.mp3",
+      "lyrics": "s045.txt",
+      "durationSec": 255,
+      "sizeBytes": 6113198
+    },
+    {
+      "id": "s046",
+      "title": "အမြဲရှိနေသူ",
+      "artist": "Fanny Htoo",
+      "category": "worship",
+      "url": "အမြဲရှိနေသူ.mp3",
+      "lyrics": "s046.txt",
+      "durationSec": 248,
+      "sizeBytes": 5484052
+    },
+    {
+      "id": "s047",
+      "title": "ကျေးဇူးတော်သက်သက်ပါ",
+      "artist": "Ah Ngae Lay",
+      "category": "worship",
+      "url": "ကျေးဇူးတော်သက်သက်ပါ.mp3",
+      "lyrics": "s047.txt",
+      "durationSec": 294,
+      "sizeBytes": 7067361
+    },
+    {
+      "id": "s048",
+      "title": "အခွင့်ထူးခံ",
+      "artist": "Paul Pyae Sone",
+      "category": "worship",
+      "url": "အခွင့်ထူးခံ.mp3",
+      "lyrics": "s048.txt",
+      "durationSec": 386,
+      "sizeBytes": 9279898
+    },
+    {
+      "id": "s049",
+      "title": "Thank You Lord",
+      "artist": "Esther Sian Ki Cing",
+      "category": "worship",
+      "url": "Thank You Lord.mp3",
+      "lyrics": "s049.txt",
+      "durationSec": 300,
+      "sizeBytes": 7193231
+    },
+    {
+      "id": "s050",
+      "title": "အထက်ခန်း",
+      "artist": "AG Youth",
+      "category": "worship",
+      "url": "အထက်ခန်း.mp3",
+      "lyrics": "s050.txt",
+      "durationSec": 314,
+      "sizeBytes": 7539261
     }
   ]
 }
