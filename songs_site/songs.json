@@ -225,6 +225,156 @@
       "lyrics": "s022.txt",
       "durationSec": 87,
       "sizeBytes": 786284 
+    },  
+    {
+      "id": "s023",
+      "title": "ဆောင်းညသက်သေ (Female Version)",
+      "artist": "စံပီး",
+      "category": "christmas",
+      "url": "ဆောင်းညသက်သေ (Female Version).mp3",
+      "lyrics": "s023.txt",
+      "durationSec": 235,
+      "sizeBytes": 5662648
+    },
+    {
+      "id": "s024",
+      "title": "အဖိုးတန်ဆောင်းည",
+      "artist": "William + Jaz3 (တေးရေး - စံပီး)",
+      "category": "christmas",
+      "url": "အဖိုးတန်ဆောင်းည.mp3",
+      "lyrics": "s024.txt",
+      "durationSec": 179,
+      "sizeBytes": 4298964
+    },
+    {
+      "id": "s025",
+      "title": "မေရှိယ",
+      "artist": "HWC",
+      "category": "christmas",
+      "url": "မေရှိယ.mp3",
+      "lyrics": "s025.txt",
+      "durationSec": 231,
+      "sizeBytes": 5550960
+    },
+    {
+      "id": "s026",
+      "title": "ခရစ္စမတ်ရဲ့ဆောင်း",
+      "artist": "Myo Gyi",
+      "category": "christmas",
+      "url": "ခရစ္စမတ်ရဲ့ဆောင်း.mp3",
+      "lyrics": "s026.txt",
+      "durationSec": 256,
+      "sizeBytes": 6145925
+    },
+    {
+      "id": "s027",
+      "title": "ခရစ္စမတ် အဓိပ္ပာယ်",
+      "artist": "လားဒင့်ထားရီ",
+      "category": "christmas",
+      "url": "ခရစ္စမတ် အဓိပ္ပာယ်.mp3",
+      "lyrics": "s027.txt",
+      "durationSec": 249,
+      "sizeBytes": 5989191
+    },
+    {
+      "id": "s028",
+      "title": "နှလုံးသားလေးထဲ မွေးဖွားရစေမှာ",
+      "artist": "Lar Dint Htar Yi",
+      "category": "christmas",
+      "url": "နှလုံးသားလေးထဲ မွေးဖွားရစေမှာ.mp3",
+      "lyrics": "s028.txt",
+      "durationSec": 235,
+      "sizeBytes": 5646255
+    },
+    {
+      "id": "s029",
+      "title": "မထူးဆန်းတဲ့ည",
+      "artist": "စံပီး၊ ရတနာဦး",
+      "category": "christmas",
+      "url": "မထူးဆန်းတဲ့ည.mp3",
+      "lyrics": "s029.txt",
+      "durationSec": 246,
+      "sizeBytes": 5922735
+    },
+    {
+      "id": "s030",
+      "title": "ကယ်တင်ဖို့လာသူ",
+      "artist": "Chaw Su Khin",
+      "category": "christmas",
+      "url": "ကယ်တင်ဖို့လာသူ.mp3",
+      "lyrics": "s030.txt",
+      "durationSec": 164,
+      "sizeBytes": 3940982
+    },
+    {
+      "id": "s031",
+      "title": "ခရစ္စမတ်ရဲ့အဓိပ္ပာယ်",
+      "artist": "Ngai Ta & Thang Tawng",
+      "category": "christmas",
+      "url": "ခရစ္စမတ်ရဲ့အဓိပ္ပာယ်.mp3",
+      "lyrics": "s031.txt",
+      "durationSec": 251,
+      "sizeBytes": 6027434
+    },
+    {
+      "id": "s032",
+      "title": "ပျော်ပါစေ ခရစ္စမတ်မှာ",
+      "artist": "Seng Mai",
+      "category": "christmas",
+      "url": "ပျော်ပါစေ ခရစ္စမတ်မှာ.mp3",
+      "lyrics": "s032.txt",
+      "durationSec": 216,
+      "sizeBytes": 5186709
+    },
+    {
+      "id": "s033",
+      "title": "အပြုံးလေးများနဲ့",
+      "artist": "Kaung Kaung",
+      "category": "christmas",
+      "url": "အပြုံးလေးများနဲ့.mp3",
+      "lyrics": "s033.txt",
+      "durationSec": 234,
+      "sizeBytes": 5627447
+    },
+    {
+      "id": "s034",
+      "title": "သင့်နှလုံးသားမှာမွေးဖွားပြီလား",
+      "artist": "",
+      "category": "christmas",
+      "url": "သင့်နှလုံးသားမှာမွေးဖွားပြီလား.mp3",
+      "lyrics": "s034.txt",
+      "durationSec": 246,
+      "sizeBytes": 592989
+    },
+    {
+      "id": "s035",
+      "title": "Marys Boy Child",
+      "artist": "Boney M.",
+      "category": "christmas",
+      "url": "Marys Boy Child.mp3",
+      "lyrics": "s035.txt",
+      "durationSec": 345,
+      "sizeBytes": 8297579
+    },
+    {
+      "id": "s036",
+      "title": "The First Noel",
+      "artist": "",
+      "category": "christmas",
+      "url": "The First Noel.mp3",
+      "lyrics": "s036.txt",
+      "durationSec": 286,
+      "sizeBytes": 6964553 
+    },
+    {
+      "id": "s037",
+      "title": "30 Minutes of Beautiful Christmas Hymns (Nonstop Worship Medley)",
+      "artist": "",
+      "category": "christmas",
+      "url": "30 Minutes of Beautiful Christmas Hymns (Nonstop Worship Medley).mp3",
+      "lyrics": "s037.txt",
+      "durationSec": 1577,
+      "sizeBytes": 37853981 
     }
   ]
 }
